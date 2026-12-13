@@ -7,6 +7,22 @@ $foo = $filter->key_a;
 ```
 See more in `sample/example.php`
 
+## JavaScript
+
+`FancyFilter.set_multiple(filtername, values)` updates multiple values in one cookie
+read and write. Values that are `undefined` or an empty string remove the
+corresponding key, matching `FancyFilter.set(...)`.
+
+```JavaScript
+FancyFilter.set_multiple('products', {
+	color: 'blue',
+	size: 'large',
+	brand: '' // remove the saved brand
+});
+
+FancyFilter.reset('products'); // remove all saved values for this filter
+```
+
 ## Documentation
 
 ```PHP
